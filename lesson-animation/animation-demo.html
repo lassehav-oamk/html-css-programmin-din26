@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            @keyframes myAnimation {
+                0%   {
+                    background-color: red;
+                    left: 0px;
+                    top: 0px;
+                }
+                25%  {
+                    background-color: yellow;
+                    top: 0px;
+                    left: 100px;
+                }
+                50%  {
+                    background-color: blue;
+                    left: 100px;
+                    top: 100px;
+                }
+                100% {
+                    background-color: green;
+                    left: 0px;
+                    top: 100px;
+                }
+            }
+
+            .box {
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                animation-name: myAnimation;
+                animation-duration: 4s;
+                position: relative;
+                margin: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Transition Demo</h1>
+        <div class="box-container">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .box {
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                margin: 10px;
+            }
+
+            .blue {
+                background-color: blue;
+            }
+
+            .green {
+                background-color: green;
+            }
+
+            #position {
+                padding: 10px;
+            }
+
+            .input-label-demo {
+                position: relative;
+                margin-top: 20px;
+            }
+
+            .input-label-demo label {
+                position: absolute;
+                left: 11px;
+                top: -10px;
+                background-color: white;
+                padding-left: 5px;
+                padding-right: 5px;
+            }            
+
+
+        </style>
+    </head>
+    <body>
+        <h1>CSS Position demo</h1>
+        <div class="box"> Position box</div>
+        <div class="box green"> Position box</div>
+        <div class="box blue"> Position box</div>
+
+        <div class="input-label-demo">
+            <label for="position">Position:</label>
+            <input type="text" id="position" name="position" placeholder="Enter position value" >  
+        </div>
+    </body>
+</html>
